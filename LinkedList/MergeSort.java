@@ -1,4 +1,4 @@
-package LinkedList;
+package linkedList;
 
 // Time complexity O(NlogN)
 public class MergeSort {
